@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CareerSetu | Team Visionaries</title>
+<link rel="icon" href="assets/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Manrope:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader"><img src="assets/logo.png" alt="Visionaries"></div>
+
+<header class="nav">
+  <a class="brand" href="#home"><img src="assets/logo.png" alt=""><b>CareerSetu</b></a>
+  <nav><a href="#home" data-i18n="nav_home"></a><a href="#dash" data-i18n="nav_dash"></a><a href="#settings" data-i18n="nav_settings"></a></nav>
+  <div class="tools">
+    <select id="quickLang" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="hinglish">Hinglish</option><option value="mr">मराठी</option></select>
+    <button id="quickSound" class="icon" aria-label="Sound">🔊</button>
+    <button id="quickTheme" class="icon" aria-label="Theme">◐</button>
+    <button id="authBtn" class="icon">Sign in</button>
+  </div>
+</header>
+
+<main>
+<section id="home" class="view">
+  <div class="hero">
+    <div class="hero-txt">
+      <h1 data-i18n="hero_title"></h1>
+      <p data-i18n="hero_sub"></p>
+      <div class="cta"><button class="btn primary" id="startBtn" data-i18n="start"></button><a class="btn ghost" href="#features" data-i18n="explore"></a></div>
+      <div class="pills"><button class="pill" data-l="en">English</button><button class="pill" data-l="hi">हिन्दी</button><button class="pill" data-l="hinglish">Hinglish</button><button class="pill" data-l="mr">मराठी</button></div>
+    </div>
+    <div class="mock" aria-hidden="true">
+      <div class="ring" style="--p:86"><div><b>86</b><small>Career readiness</small></div></div>
+      <div class="mrow"><span>Resume</span><div class="bar"><i style="width:84%"></i></div></div>
+      <div class="mrow"><span>Interview</span><div class="bar"><i style="width:72%"></i></div></div>
+      <div class="mrow"><span>Attendance</span><div class="bar"><i style="width:91%"></i></div></div>
+      <div class="tag t1">✓ Resume checked</div><div class="tag t2">Next: mock interview</div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div><b>7</b><span data-i18n="st1"></span></div><div><b>4</b><span data-i18n="st2"></span></div><div><b>0</b><span data-i18n="st3"></span></div>
+  </div>
+
+  <h2 id="features" data-i18n="features_title"></h2>
+  <div class="bento" id="featureGrid"></div>
+
+  <h2 data-i18n="how_title"></h2>
+  <ol class="steps"><li data-i18n="s1"></li><li data-i18n="s2"></li><li data-i18n="s3"></li></ol>
+
+  <div class="team"><img src="assets/logo.png" alt="Team Visionaries"><div><h2 data-i18n="team_title"></h2><p data-i18n="team_text"></p></div></div>
+
+  <div class="ctaband"><h2 data-i18n="cta_title"></h2><p data-i18n="cta_sub"></p><button class="btn light" id="startBtn2" data-i18n="start"></button></div>
+</section>
+
+<section id="dash" class="view">
+  <h2><span data-i18n="welcome"></span> <small id="who"></small></h2>
+  <button class="btn ghost" id="dl" type="button">Download report (PDF)</button>
+  <div class="grid" id="moduleGrid"></div>
+</section>
+
+<section id="settings" class="view narrow">
+  <h2 data-i18n="nav_settings"></h2>
+  <div class="row"><label>Profile</label><button class="btn ghost" id="editProf" type="button">Edit</button></div>
+  <div class="row"><label data-i18n="set_lang"></label><select id="setLang"><option value="en">English</option><option value="hi">हिन्दी</option><option value="hinglish">Hinglish</option><option value="mr">मराठी</option></select></div>
+  <div class="row"><label data-i18n="set_theme"></label><select id="setTheme"><option value="dark" data-i18n="dark"></option><option value="light" data-i18n="light"></option></select></div>
+  <div class="row"><label data-i18n="set_sound"></label><button id="setSound" class="toggle" role="switch" aria-checked="true"></button></div>
+  <div class="row"><label data-i18n="set_font"></label><select id="setFont"><option value="14" data-i18n="small"></option><option value="16" data-i18n="medium"></option><option value="19" data-i18n="large"></option></select></div>
+  <div class="row"><label data-i18n="set_motion"></label><button id="setMotion" class="toggle" role="switch" aria-checked="true"></button></div>
+</section>
+</main>
+
+<footer><img src="assets/logo.png" alt=""><span>Dream • Innovate • Build</span></footer>
+
+<div id="panel" class="panel" hidden><div class="pin"><div class="phead"><h2 id="ptitle"></h2><button class="icon" id="pclose" aria-label="Close">✕</button></div><div id="pbody"></div></div></div>
+
+<div id="authModal" class="modal" hidden><div class="box left"><h3 id="authTitle">Sign in</h3>
+<label>Email<input id="au_email" type="email" autocomplete="email"></label>
+<label>Password<input id="au_pw" type="password" autocomplete="current-password"></label>
+<p id="au_err" class="bad"></p><button class="btn primary" id="au_go" type="button">Sign in</button>
+<p class="mut"><a href="#" id="au_sw">Create an account</a></p></div></div>
+
+<div id="profModal" class="modal" hidden><div class="box left"><h3>Create your profile</h3>
+<label>Name<input id="pf_name" placeholder="Your name"></label>
+<label>Branch<select id="pf_branch"><option>CSE</option><option>IT</option><option>AI&amp;ML</option><option>ECE</option><option>Mechanical</option><option>Civil</option><option>Electrical</option></select></label>
+<label>Semester<select id="pf_sem"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+<label>Career goal<select id="pf_goal"></select></label>
+<label>Your skills</label><div id="pf_skills" class="chips"></div>
+<button class="btn primary" id="pf_save" type="button">Save profile</button></div></div>
+
+<script src="js/lang.js"></script><script src="js/app.js"></script><script src="js/modules.js"></script><script src="js/auth.js"></script>
+</body>
+</html>
